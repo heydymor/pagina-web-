@@ -4,3 +4,5 @@
     <p><strong>Teléfono:</strong> +57 300 123 4567</p>
     <p><strong>Horario de atención:</strong> Lunes a Sábado de 7:00 AM a 8:00 PM.</p>
 </div>
+<img src="assets/img/rappi.jpg" alt="Realiza tu pedido"
+    style="width:100%; max-width:300px; display:block; margin:20px auto;">
